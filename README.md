@@ -1,8 +1,8 @@
 # Fork 索引
 
-Ian（ian-o19）所有 fork 的分類索引，共 49 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
+Ian（ian-o19）所有 fork 的分類索引，共 50 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
 
-- 更新日期：2026-12-21
+- 更新日期：2026-12-22
 - 自有倉庫：[anytls](https://github.com/ian-o19/anytls)（非 fork）
 - 快照合集：[fork-collection](https://github.com/ian-o19/fork-collection)（大倉庫另有專屬 `fork-collection-<名稱>`）
 
@@ -21,6 +21,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 49 個。fork 本身保留在�
 | [AndroidLibXrayLite](https://github.com/ian-o19/AndroidLibXrayLite) · [快照](https://github.com/ian-o19/fork-collection-AndroidLibXrayLite) | [2dust/AndroidLibXrayLite](https://github.com/2dust/AndroidLibXrayLite) | `2588aa7d8eb8` | — |
 | [v2ray-core](https://github.com/ian-o19/v2ray-core) | [v2fly/v2ray-core](https://github.com/v2fly/v2ray-core) | `1d5839f89560` | A platform for building proxies to bypass network restrictions. |
 | [surfboard](https://github.com/ian-o19/surfboard) | [getsurfboard/surfboard](https://github.com/getsurfboard/surfboard) | `4ad978c1fad5` | https://getsurfboard.com |
+| [manual](https://github.com/ian-o19/manual) | [getsurfboard/manual](https://github.com/getsurfboard/manual) | `059ed60ad34e` | Surfboard 使用手冊網站（Docusaurus） |
 
 ## 規則集
 
