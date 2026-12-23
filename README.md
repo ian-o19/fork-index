@@ -1,8 +1,8 @@
 # Fork 索引
 
-Ian（ian-o19）所有 fork 的分類索引，共 50 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
+Ian（ian-o19）所有 fork 的分類索引，共 54 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
 
-- 更新日期：2026-12-22
+- 更新日期：2026-12-23
 - 自有倉庫：[anytls](https://github.com/ian-o19/anytls)（非 fork）
 - 快照合集：[fork-collection](https://github.com/ian-o19/fork-collection)（大倉庫另有專屬 `fork-collection-<名稱>`）
 
@@ -52,6 +52,10 @@ Ian（ian-o19）所有 fork 的分類索引，共 50 個。fork 本身保留在�
 | [For-own-use](https://github.com/ian-o19/For-own-use) | [Tartarus2014/For-own-use](https://github.com/Tartarus2014/For-own-use) | `9899229f4f93` | 自用 |
 | [uBlock](https://github.com/ian-o19/uBlock) · [快照](https://github.com/ian-o19/fork-collection-uBlock) | [gorhill/uBlock](https://github.com/gorhill/uBlock) | `5f4b98cf0e1e` | uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean. |
 | [mini](https://github.com/ian-o19/mini) | [Orz-3/mini](https://github.com/Orz-3/mini) | `0e2bab71d8db` | mini icon  |
+| [Qure](https://github.com/ian-o19/Qure) | [Koolson/Qure](https://github.com/Koolson/Qure) | `4ec0bc969be9` | Quantumult X Policy Icon Set |
+| [-](https://github.com/ian-o19/-) | [weigeshen/-](https://github.com/weigeshen/-) | `4e1161687a38` | 自家用的杂货仓库 |
+| [wool_scripts](https://github.com/ian-o19/wool_scripts) | [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | `4eb469822dfe` | 收集 Loon、Surge、QuantumultX、ShadowRocket、Egern 的配置與去廣告規則 |
+| [lige_icon](https://github.com/ian-o19/lige_icon) | [lige47/lige_icon](https://github.com/lige47/lige_icon) | `935020a34e7a` | QuanX、Loon、Surge 等圖標繪製、部分規則、解鎖檢測腳本 |
 
 ## AI 工具
 
