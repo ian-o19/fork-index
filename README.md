@@ -1,8 +1,8 @@
 # Fork 索引
 
-Ian（ian-o19）所有 fork 的分類索引，共 54 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
+Ian（ian-o19）所有 fork 的分類索引，共 55 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
 
-- 更新日期：2026-12-23
+- 更新日期：2026-12-24
 - 自有倉庫：[anytls](https://github.com/ian-o19/anytls)（非 fork）
 - 快照合集：[fork-collection](https://github.com/ian-o19/fork-collection)（大倉庫另有專屬 `fork-collection-<名稱>`）
 
@@ -66,6 +66,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 54 個。fork 本身保留在�
 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) · [快照](https://github.com/ian-o19/fork-collection-gpt-engineer) | [AntonOsika/gpt-engineer](https://github.com/AntonOsika/gpt-engineer) | `a90fcd543eed` | CLI platform to experiment with codegen. Precursor to: https://lovable.dev |
 | [rea](https://github.com/ian-o19/rea) · [快照](https://github.com/ian-o19/fork-collection-rea) | [morluto/rea](https://github.com/morluto/rea) | `601641751783` | Reverse engineer anything, Reimagine everything. RE anything from app behavior d… |
 | [gemini-skills](https://github.com/ian-o19/gemini-skills) | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | `f4f25e3c8b55` | Skills for the Gemini API, SDK and model/agent interactions |
+| [codeapp](https://github.com/ian-o19/codeapp) · [快照](https://github.com/ian-o19/fork-collection-codeapp) | [thebaselab/codeapp](https://github.com/thebaselab/codeapp) | `5033a0d3fad3` | Building a full-fledged code editor for iPad |
 
 ## Awesome 清單
 
