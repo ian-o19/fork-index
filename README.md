@@ -112,3 +112,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 55 個。fork 本身保留在�
 | Fork | 上游 | 快照 commit | 說明 | 中文關鍵字／別名 |
 |---|---|---|---|---|
 | [chinese-days](https://github.com/ian-o19/chinese-days) | [vsme/chinese-days](https://github.com/vsme/chinese-days) | `a34a63c0277e` | 中国法定节假日、调休和工作日、24节气查询，农历阳历互转，提供 JSON 文件，对非开发者，还提供 iCal 日历订阅，可供 Google Calendar、A… | 日曆、節假日、調休、節氣、農曆、iCal |
+
+## 跨帳號索引
+
+- [bruce019 倉庫分類索引](bruce019-index.md) — bruce019 的 241 個公開倉庫分 12 類（2026-12-24 只讀盤點）。bruce019 與 ian-o19 分開維護，本索引唯讀；其中 28 個與 ian-o19 同名重疊，以 ian-o19 那份（有同步維護）為準。
