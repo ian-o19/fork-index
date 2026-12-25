@@ -1,8 +1,8 @@
 # Fork 索引
 
-Ian（ian-o19）所有 fork 的分類索引，共 55 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
+Ian（ian-o19）所有 fork 的分類索引，共 57 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
 
-- 更新日期：2026-12-24
+- 更新日期：2026-12-25
 - 自有倉庫：[anytls](https://github.com/ian-o19/anytls)（非 fork）
 - 快照合集：[fork-collection](https://github.com/ian-o19/fork-collection)（大倉庫另有專屬 `fork-collection-<名稱>`）
 
@@ -14,6 +14,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 55 個。fork 本身保留在�
 
 最近補入：
 
+- 2026-12-25：[freefall](https://github.com/ian-o19/freefall)、[dsh-Go](https://github.com/ian-o19/dsh-Go)（AI 代理，AI 工具）
 - 2026-12-24：[codeapp](https://github.com/ian-o19/codeapp)（iPad 程式編輯器，AI 工具）
 - 2026-12-23：[Qure](https://github.com/ian-o19/Qure)、[-](https://github.com/ian-o19/-)、[wool_scripts](https://github.com/ian-o19/wool_scripts)、[lige_icon](https://github.com/ian-o19/lige_icon)（圖示／腳本，代理工具與腳本）
 - 2026-12-22：[manual](https://github.com/ian-o19/manual)（Surfboard 手冊，代理客戶端與核心）
@@ -79,6 +80,8 @@ Ian（ian-o19）所有 fork 的分類索引，共 55 個。fork 本身保留在�
 | [rea](https://github.com/ian-o19/rea) · [快照](https://github.com/ian-o19/fork-collection-rea) | [morluto/rea](https://github.com/morluto/rea) | `601641751783` | Reverse engineer anything, Reimagine everything. RE anything from app behavior d… | 逆向工程、Reverse Engineer Anything、MCP、morluto、有快照倉庫 |
 | [gemini-skills](https://github.com/ian-o19/gemini-skills) | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | `f4f25e3c8b55` | Skills for the Gemini API, SDK and model/agent interactions | Gemini、Google AI、skills、API |
 | [codeapp](https://github.com/ian-o19/codeapp) · [快照](https://github.com/ian-o19/fork-collection-codeapp) | [thebaselab/codeapp](https://github.com/thebaselab/codeapp) | `5033a0d3fad3` | Building a full-fledged code editor for iPad | 編輯器、iPad、VS Code、程式編輯器、thebaselab、有快照倉庫 |
+| [freefall](https://github.com/ian-o19/freefall) | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | `6a7010af3c87` | 語音＋螢幕代理，說話就能操作電腦（macOS 為主） | 語音代理、螢幕代理、電腦代理、walidboulanouar |
+| [dsh-Go](https://github.com/ian-o19/dsh-Go) · [快照](https://github.com/ian-o19/fork-collection-dsh-Go) | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | `9a2c6fe1f132` | 把 DeepSeek Harness、Claude Code、Codex 等代理裝進手機 | 手機代理、DeepSeek、Claude Code、Codex、ccch1mneyyy、有快照倉庫 |
 
 ## Awesome 清單
 
