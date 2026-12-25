@@ -10,7 +10,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 57 個。fork 本身保留在�
 
 在本頁用瀏覽器搜尋（Ctrl+F／⌘F）輸入中文關鍵字即可命中，例如「圖示」「規則集」「輸入法」「編輯器」「去廣告」。表格最後一欄是中文關鍵字／別名；標「有快照倉庫」者另有唯讀文字快照 `fork-collection-<名稱>`，可同步的是 fork 本身。
 
-分類目錄：[代理客戶端與核心](#代理客戶端與核心) · [規則集](#規則集) · [代理工具與腳本](#代理工具與腳本) · [AI 工具](#ai-工具) · [Awesome 清單](#awesome-清單) · [Android 與系統](#android-與系統) · [輸入法](#輸入法) · [日曆與生活](#日曆與生活)
+[高星 fork](#高星-fork上游-10000-以上) · 分類目錄：[代理客戶端與核心](#代理客戶端與核心) · [規則集](#規則集) · [代理工具與腳本](#代理工具與腳本) · [AI 工具](#ai-工具) · [Awesome 清單](#awesome-清單) · [Android 與系統](#android-與系統) · [輸入法](#輸入法) · [日曆與生活](#日曆與生活)
 
 最近補入：
 
@@ -18,6 +18,34 @@ Ian（ian-o19）所有 fork 的分類索引，共 57 個。fork 本身保留在�
 - 2026-12-24：[codeapp](https://github.com/ian-o19/codeapp)（iPad 程式編輯器，AI 工具）
 - 2026-12-23：[Qure](https://github.com/ian-o19/Qure)、[-](https://github.com/ian-o19/-)、[wool_scripts](https://github.com/ian-o19/wool_scripts)、[lige_icon](https://github.com/ian-o19/lige_icon)（圖示／腳本，代理工具與腳本）
 - 2026-12-22：[manual](https://github.com/ian-o19/manual)（Surfboard 手冊，代理客戶端與核心）
+
+## 高星 fork（上游 ⭐10,000 以上）
+
+規則（2026-12-25 定）：上游星數達萬星以上的 fork 只入 List [高星 fork](https://github.com/stars/ian-o19/lists/%E9%AB%98%E6%98%9F-fork)，不入普通分類列表；以下按星數由高到低（星數查於 2026-12-25，會隨時間變動）。本索引的分類表格仍保留全部 fork 作總目錄。
+
+| 排名 | Fork | 上游星數 |
+|---|---|---|
+| 1 | [rea](https://github.com/ian-o19/rea) | 509,999 |
+| 2 | [HelloGitHub](https://github.com/ian-o19/HelloGitHub) | 197,889 |
+| 3 | [Awesome-Hacking](https://github.com/ian-o19/Awesome-Hacking) | 129,083 |
+| 4 | [awesome-mac](https://github.com/ian-o19/awesome-mac) | 121,672 |
+| 5 | [dsh-Go](https://github.com/ian-o19/dsh-Go) | 75,559 |
+| 6 | [uBlock](https://github.com/ian-o19/uBlock) | 70,505 |
+| 7 | [v2rayNG](https://github.com/ian-o19/v2rayNG) | 68,432 |
+| 8 | [awesome-nodejs](https://github.com/ian-o19/awesome-nodejs) | 67,928 |
+| 9 | [termux-app](https://github.com/ian-o19/termux-app) | 67,815 |
+| 10 | [Magisk](https://github.com/ian-o19/Magisk) | 65,070 |
+| 11 | [awesome-rust](https://github.com/ian-o19/awesome-rust) | 61,863 |
+| 12 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,900 |
+| 13 | [awesome-compose](https://github.com/ian-o19/awesome-compose) | 46,895 |
+| 14 | [freefall](https://github.com/ian-o19/freefall) | 42,810 |
+| 15 | [sing-box](https://github.com/ian-o19/sing-box) | 41,274 |
+| 16 | [v2ray-core](https://github.com/ian-o19/v2ray-core) | 34,872 |
+| 17 | [ios_rule_script](https://github.com/ian-o19/ios_rule_script) | 28,788 |
+| 18 | [NekoBoxForAndroid](https://github.com/ian-o19/NekoBoxForAndroid) | 23,767 |
+| 19 | [subconverter](https://github.com/ian-o19/subconverter) | 17,131 |
+| 20 | [ddgksf2013](https://github.com/ian-o19/ddgksf2013) | 14,149 |
+| 21 | [iRingo](https://github.com/ian-o19/iRingo) | 10,687 |
 
 ## 代理客戶端與核心
 
