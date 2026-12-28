@@ -23,9 +23,9 @@ Ian（ian-o19）所有 fork 的分類索引，共 60 個。fork 本身保留在�
 - 2026-12-23：[Qure](https://github.com/ian-o19/Qure)、[-](https://github.com/ian-o19/-)、[wool_scripts](https://github.com/ian-o19/wool_scripts)、[lige_icon](https://github.com/ian-o19/lige_icon)（圖示／腳本，代理工具與腳本）
 - 2026-12-22：[manual](https://github.com/ian-o19/manual)（Surfboard 手冊，代理客戶端與核心）
 
-## 高星 fork（上游 ⭐10,000 以上）
+## 高星 fork（上游 ⭐50,000 以上）
 
-規則（2026-12-25 定）：上游星數達萬星以上的 fork 只入 List [高星 fork](https://github.com/stars/ian-o19/lists/%E9%AB%98%E6%98%9F-fork)，不入普通分類列表；以下按星數由高到低（星數查於 2026-12-25，會隨時間變動）。本索引的分類表格仍保留全部 fork 作總目錄。
+規則（2026-12-28 修訂，原 2026-12-25 為萬星）：上游星數達 50,000 以上的 fork 只入 List [高星 fork](https://github.com/stars/ian-o19/lists/%E9%AB%98%E6%98%9F-fork)，不入普通分類列表；以下按星數由高到低（星數查於 2026-12-25，會隨時間變動）。本索引的分類表格仍保留全部 fork 作總目錄。
 
 | 排名 | Fork | 上游星數 |
 |---|---|---|
@@ -42,15 +42,6 @@ Ian（ian-o19）所有 fork 的分類索引，共 60 個。fork 本身保留在�
 | 11 | [awesome-rust](https://github.com/ian-o19/awesome-rust) | 61,863 |
 | 12 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,900 |
 | 13 | [awesome-compose](https://github.com/ian-o19/awesome-compose) | 46,895 |
-| 14 | [freefall](https://github.com/ian-o19/freefall) | 42,810 |
-| 15 | [github-chinese](https://github.com/ian-o19/github-chinese) | 42,739 |
-| 16 | [sing-box](https://github.com/ian-o19/sing-box) | 41,274 |
-| 17 | [v2ray-core](https://github.com/ian-o19/v2ray-core) | 34,872 |
-| 18 | [ios_rule_script](https://github.com/ian-o19/ios_rule_script) | 28,788 |
-| 19 | [NekoBoxForAndroid](https://github.com/ian-o19/NekoBoxForAndroid) | 23,767 |
-| 20 | [subconverter](https://github.com/ian-o19/subconverter) | 17,131 |
-| 21 | [ddgksf2013](https://github.com/ian-o19/ddgksf2013) | 14,149 |
-| 22 | [iRingo](https://github.com/ian-o19/iRingo) | 10,687 |
 
 ## 代理客戶端與核心
 
