@@ -41,7 +41,6 @@ Ian（ian-o19）所有 fork 的分類索引，共 60 個。fork 本身保留在�
 | 10 | [Magisk](https://github.com/ian-o19/Magisk) | 65,070 |
 | 11 | [awesome-rust](https://github.com/ian-o19/awesome-rust) | 61,863 |
 | 12 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,900 |
-| 13 | [awesome-compose](https://github.com/ian-o19/awesome-compose) | 46,895 |
 
 ## 代理客戶端與核心
 
