@@ -2,7 +2,7 @@
 
 Ian（ian-o19）所有 fork 的分類索引，共 57 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
 
-- 更新日期：2026-12-25
+- 更新日期：2026-12-28
 - 自有倉庫：[anytls](https://github.com/ian-o19/anytls)（非 fork）
 - 快照合集：[fork-collection](https://github.com/ian-o19/fork-collection)（大倉庫另有專屬 `fork-collection-<名稱>`）
 
@@ -12,7 +12,11 @@ Ian（ian-o19）所有 fork 的分類索引，共 57 個。fork 本身保留在�
 
 [高星 fork](#高星-fork上游-10000-以上) · 分類目錄：[代理客戶端與核心](#代理客戶端與核心) · [規則集](#規則集) · [代理工具與腳本](#代理工具與腳本) · [AI 工具](#ai-工具) · [Awesome 清單](#awesome-清單) · [Android 與系統](#android-與系統) · [輸入法](#輸入法) · [日曆與生活](#日曆與生活)
 
+入庫規則（2026-12-28 定）：大倉庫（約 100MB 以上）只 fork 備份、不入 fork-collection 快照，索引標明「大倉庫，僅 fork」即可，不留待入庫狀態。
+
 最近補入：
+
+- 2026-12-25：[alma](https://github.com/ian-o19/alma)（桌面代理 harness，AI 工具；大倉庫，僅 fork）
 
 - 2026-12-25：[freefall](https://github.com/ian-o19/freefall)、[dsh-Go](https://github.com/ian-o19/dsh-Go)（AI 代理，AI 工具）
 - 2026-12-24：[codeapp](https://github.com/ian-o19/codeapp)（iPad 程式編輯器，AI 工具）
@@ -110,6 +114,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 57 個。fork 本身保留在�
 | [codeapp](https://github.com/ian-o19/codeapp) · [快照](https://github.com/ian-o19/fork-collection-codeapp) | [thebaselab/codeapp](https://github.com/thebaselab/codeapp) | `5033a0d3fad3` | Building a full-fledged code editor for iPad | 編輯器、iPad、VS Code、程式編輯器、thebaselab、有快照倉庫 |
 | [freefall](https://github.com/ian-o19/freefall) | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | `6a7010af3c87` | 語音＋螢幕代理，說話就能操作電腦（macOS 為主） | 語音代理、螢幕代理、電腦代理、walidboulanouar |
 | [dsh-Go](https://github.com/ian-o19/dsh-Go) · [快照](https://github.com/ian-o19/fork-collection-dsh-Go) | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | `9a2c6fe1f132` | 把 DeepSeek Harness、Claude Code、Codex 等代理裝進手機 | 手機代理、DeepSeek、Claude Code、Codex、ccch1mneyyy、有快照倉庫 |
+| [alma](https://github.com/ian-o19/alma) | [yetone/alma](https://github.com/yetone/alma) | — | 桌面 AI 代理 harness，手機監控 | 代理 harness、桌面代理、yetone、大倉庫，僅 fork |
 
 ## Awesome 清單
 
