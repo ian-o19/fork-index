@@ -1,6 +1,6 @@
 # Fork 索引
 
-Ian（ian-o19）所有 fork 的分類索引，共 57 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
+Ian（ian-o19）所有 fork 的分類索引，共 60 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
 
 - 更新日期：2026-12-28
 - 自有倉庫：[anytls](https://github.com/ian-o19/anytls)（非 fork）
@@ -43,13 +43,14 @@ Ian（ian-o19）所有 fork 的分類索引，共 57 個。fork 本身保留在�
 | 12 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,900 |
 | 13 | [awesome-compose](https://github.com/ian-o19/awesome-compose) | 46,895 |
 | 14 | [freefall](https://github.com/ian-o19/freefall) | 42,810 |
-| 15 | [sing-box](https://github.com/ian-o19/sing-box) | 41,274 |
-| 16 | [v2ray-core](https://github.com/ian-o19/v2ray-core) | 34,872 |
-| 17 | [ios_rule_script](https://github.com/ian-o19/ios_rule_script) | 28,788 |
-| 18 | [NekoBoxForAndroid](https://github.com/ian-o19/NekoBoxForAndroid) | 23,767 |
-| 19 | [subconverter](https://github.com/ian-o19/subconverter) | 17,131 |
-| 20 | [ddgksf2013](https://github.com/ian-o19/ddgksf2013) | 14,149 |
-| 21 | [iRingo](https://github.com/ian-o19/iRingo) | 10,687 |
+| 15 | [github-chinese](https://github.com/ian-o19/github-chinese) | 42,739 |
+| 16 | [sing-box](https://github.com/ian-o19/sing-box) | 41,274 |
+| 17 | [v2ray-core](https://github.com/ian-o19/v2ray-core) | 34,872 |
+| 18 | [ios_rule_script](https://github.com/ian-o19/ios_rule_script) | 28,788 |
+| 19 | [NekoBoxForAndroid](https://github.com/ian-o19/NekoBoxForAndroid) | 23,767 |
+| 20 | [subconverter](https://github.com/ian-o19/subconverter) | 17,131 |
+| 21 | [ddgksf2013](https://github.com/ian-o19/ddgksf2013) | 14,149 |
+| 22 | [iRingo](https://github.com/ian-o19/iRingo) | 10,687 |
 
 ## 代理客戶端與核心
 
@@ -80,6 +81,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 57 個。fork 本身保留在�
 | [ddgksf2013](https://github.com/ian-o19/ddgksf2013) | [ddgksf2013/ddgksf2013](https://github.com/ddgksf2013/ddgksf2013) | `dd96698b7c4c` | 墨鱼去广告计划 ｜ QuantumultX 去广告 ｜ 去开屏广告 ｜ 应用净化 ｜ 会员解锁 ｜ 墨鱼配置 ｜ 应用增强 ｜ 网页优化 ｜ 网盘资源 ｜ 模块… | 去廣告、墨魚、圈X、開屏廣告、模組 |
 | [GeoCN](https://github.com/ian-o19/GeoCN) | [ljxi/GeoCN](https://github.com/ljxi/GeoCN) | `96ae0efc2897` | 中国大陆高精度IPV4+IPV6离线库，部分IP精确到区 | IP 庫、中國 IP、離線庫、GeoIP |
 | [ProxyResource](https://github.com/ian-o19/ProxyResource) · [快照](https://github.com/ian-o19/fork-collection-ProxyResource) | [luestr/ProxyResource](https://github.com/luestr/ProxyResource) | `b7f70ce6ed20` | 可莉的Loon资源库 ｜ 插件 ｜ 脚本 ｜ 规则 | Loon 資源、插件、腳本、可莉、luestr、有快照倉庫 |
+| [meta-rules-dat](https://github.com/ian-o19/meta-rules-dat) | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | — | mihomo 規則資料庫（geoip/geosite） | mihomo、規則資料、geoip、geosite、MetaCubeX |
 
 ## 代理工具與腳本
 
@@ -101,6 +103,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 57 個。fork 本身保留在�
 | [-](https://github.com/ian-o19/-) | [weigeshen/-](https://github.com/weigeshen/-) | `4e1161687a38` | 自家用的杂货仓库 | 圖示、雜貨倉庫、weigeshen、icon |
 | [wool_scripts](https://github.com/ian-o19/wool_scripts) | [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | `4eb469822dfe` | 收集 Loon、Surge、QuantumultX、ShadowRocket、Egern 的配置與去廣告規則 | 腳本集、去廣告、配置、fmz200、Loon、Surge、圈X、Egern |
 | [lige_icon](https://github.com/ian-o19/lige_icon) | [lige47/lige_icon](https://github.com/lige47/lige_icon) | `935020a34e7a` | QuanX、Loon、Surge 等圖標繪製、部分規則、解鎖檢測腳本 | 圖示、icon、解鎖檢測、lige47、QuanX-icon-rule 舊名 |
+| [github-chinese](https://github.com/ian-o19/github-chinese) | [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | — | GitHub 中文化介面瀏覽器擴充 | GitHub 漢化、中文化、瀏覽器擴充、maboloshi |
 
 ## AI 工具
 
