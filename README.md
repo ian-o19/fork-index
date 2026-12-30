@@ -1,6 +1,6 @@
 # Fork 索引
 
-Ian（ian-o19）所有 fork 的分類索引，共 69 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
+Ian（ian-o19）所有 fork 的分類索引，共 70 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
 
 - 更新日期：2026-12-30
 - 自有倉庫：[anytls](https://github.com/ian-o19/anytls)（非 fork）
@@ -16,7 +16,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 69 個。fork 本身保留在�
 
 最近補入：
 
-- 2026-12-30：[superpowers](https://github.com/ian-o19/superpowers)、[opencode](https://github.com/ian-o19/opencode)、[orca](https://github.com/ian-o19/orca)、[graphify](https://github.com/ian-o19/graphify)、[cc-switch](https://github.com/ian-o19/cc-switch)、[t3code](https://github.com/ian-o19/t3code)、[OpenSpec](https://github.com/ian-o19/OpenSpec)、[chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp)、[codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp)（AI 效率工具日報優先試批次，AI 工具；上游皆 ⭐50,000 以上，只入「高星 fork」List）
+- 2026-12-30：[superpowers](https://github.com/ian-o19/superpowers)、[opencode](https://github.com/ian-o19/opencode)、[orca](https://github.com/ian-o19/orca)、[graphify](https://github.com/ian-o19/graphify)、[cc-switch](https://github.com/ian-o19/cc-switch)、[t3code](https://github.com/ian-o19/t3code)、[OpenSpec](https://github.com/ian-o19/OpenSpec)、[chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp)、[codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp)、[security-audit-skill](https://github.com/ian-o19/security-audit-skill)（AI 效率工具日報，AI 工具；上游皆 ⭐50,000 以上，只入「高星 fork」List）
 
 - 2026-12-25：[alma](https://github.com/ian-o19/alma)（桌面代理 harness，AI 工具；大倉庫，僅 fork）
 
@@ -41,17 +41,18 @@ Ian（ian-o19）所有 fork 的分類索引，共 69 個。fork 本身保留在�
 | 8 | [Awesome-Hacking](https://github.com/ian-o19/Awesome-Hacking) | 129,590 |
 | 9 | [awesome-mac](https://github.com/ian-o19/awesome-mac) | 122,056 |
 | 10 | [t3code](https://github.com/ian-o19/t3code) | 117,232 |
-| 11 | [dsh-Go](https://github.com/ian-o19/dsh-Go) | 84,845 |
-| 12 | [OpenSpec](https://github.com/ian-o19/OpenSpec) | 78,074 |
-| 13 | [uBlock](https://github.com/ian-o19/uBlock) | 70,647 |
-| 14 | [v2rayNG](https://github.com/ian-o19/v2rayNG) | 68,795 |
-| 15 | [termux-app](https://github.com/ian-o19/termux-app) | 68,203 |
-| 16 | [awesome-nodejs](https://github.com/ian-o19/awesome-nodejs) | 67,987 |
-| 17 | [Magisk](https://github.com/ian-o19/Magisk) | 65,217 |
-| 18 | [chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp) | 64,971 |
-| 19 | [awesome-rust](https://github.com/ian-o19/awesome-rust) | 62,027 |
-| 20 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,893 |
-| 21 | [codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp) | 50,477 |
+| 11 | [security-audit-skill](https://github.com/ian-o19/security-audit-skill) | 91,171 |
+| 12 | [dsh-Go](https://github.com/ian-o19/dsh-Go) | 84,845 |
+| 13 | [OpenSpec](https://github.com/ian-o19/OpenSpec) | 78,074 |
+| 14 | [uBlock](https://github.com/ian-o19/uBlock) | 70,647 |
+| 15 | [v2rayNG](https://github.com/ian-o19/v2rayNG) | 68,795 |
+| 16 | [termux-app](https://github.com/ian-o19/termux-app) | 68,203 |
+| 17 | [awesome-nodejs](https://github.com/ian-o19/awesome-nodejs) | 67,987 |
+| 18 | [Magisk](https://github.com/ian-o19/Magisk) | 65,217 |
+| 19 | [chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp) | 64,971 |
+| 20 | [awesome-rust](https://github.com/ian-o19/awesome-rust) | 62,027 |
+| 21 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,893 |
+| 22 | [codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp) | 50,477 |
 
 ## 代理客戶端與核心
 
@@ -128,6 +129,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 69 個。fork 本身保留在�
 | [OpenSpec](https://github.com/ian-o19/OpenSpec) | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | — | spec-driven development 流程工具 | 規格驅動、SDD、規格、Fission-AI |
 | [chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp) | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | — | Chrome DevTools 官方 MCP server | Chrome、DevTools、MCP、瀏覽器除錯、Google 官方 |
 | [codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp) | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | — | 本機程式碼知識圖譜 MCP server | 程式碼圖譜、MCP、本機索引、DeusData、大倉庫，僅 fork |
+| [security-audit-skill](https://github.com/ian-o19/security-audit-skill) | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | — | Cloudflare 官方 coding-agent 安全稽核 skill | 安全稽核、威脅模型、Cloudflare、skill |
 
 ## Awesome 清單
 
