@@ -1,8 +1,8 @@
 # Fork 索引
 
-Ian（ian-o19）所有 fork 的分類索引，共 60 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
+Ian（ian-o19）所有 fork 的分類索引，共 69 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
 
-- 更新日期：2026-12-28
+- 更新日期：2026-12-30
 - 自有倉庫：[anytls](https://github.com/ian-o19/anytls)（非 fork）
 - 快照合集：[fork-collection](https://github.com/ian-o19/fork-collection)（大倉庫另有專屬 `fork-collection-<名稱>`）
 
@@ -16,6 +16,8 @@ Ian（ian-o19）所有 fork 的分類索引，共 60 個。fork 本身保留在�
 
 最近補入：
 
+- 2026-12-30：[superpowers](https://github.com/ian-o19/superpowers)、[opencode](https://github.com/ian-o19/opencode)、[orca](https://github.com/ian-o19/orca)、[graphify](https://github.com/ian-o19/graphify)、[cc-switch](https://github.com/ian-o19/cc-switch)、[t3code](https://github.com/ian-o19/t3code)、[OpenSpec](https://github.com/ian-o19/OpenSpec)、[chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp)、[codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp)（AI 效率工具日報優先試批次，AI 工具；上游皆 ⭐50,000 以上，只入「高星 fork」List）
+
 - 2026-12-25：[alma](https://github.com/ian-o19/alma)（桌面代理 harness，AI 工具；大倉庫，僅 fork）
 
 - 2026-12-25：[freefall](https://github.com/ian-o19/freefall)、[dsh-Go](https://github.com/ian-o19/dsh-Go)（AI 代理，AI 工具）
@@ -25,22 +27,31 @@ Ian（ian-o19）所有 fork 的分類索引，共 60 個。fork 本身保留在�
 
 ## 高星 fork（上游 ⭐50,000 以上）
 
-規則（2026-12-28 修訂，原 2026-12-25 為萬星）：上游星數達 50,000 以上的 fork 只入 List [高星 fork](https://github.com/stars/ian-o19/lists/%E9%AB%98%E6%98%9F-fork)，不入普通分類列表；以下按星數由高到低（星數查於 2026-12-25，會隨時間變動）。本索引的分類表格仍保留全部 fork 作總目錄。
+規則（2026-12-28 修訂，原 2026-12-25 為萬星）：上游星數達 50,000 以上的 fork 只入 List [高星 fork](https://github.com/stars/ian-o19/lists/%E9%AB%98%E6%98%9F-fork)，不入普通分類列表；以下按星數由高到低（星數查於 2026-12-30，會隨時間變動）。本索引的分類表格仍保留全部 fork 作總目錄。
 
 | 排名 | Fork | 上游星數 |
 |---|---|---|
-| 1 | [rea](https://github.com/ian-o19/rea) | 509,999 |
-| 2 | [HelloGitHub](https://github.com/ian-o19/HelloGitHub) | 197,889 |
-| 3 | [Awesome-Hacking](https://github.com/ian-o19/Awesome-Hacking) | 129,083 |
-| 4 | [awesome-mac](https://github.com/ian-o19/awesome-mac) | 121,672 |
-| 5 | [dsh-Go](https://github.com/ian-o19/dsh-Go) | 75,559 |
-| 6 | [uBlock](https://github.com/ian-o19/uBlock) | 70,505 |
-| 7 | [v2rayNG](https://github.com/ian-o19/v2rayNG) | 68,432 |
-| 8 | [awesome-nodejs](https://github.com/ian-o19/awesome-nodejs) | 67,928 |
-| 9 | [termux-app](https://github.com/ian-o19/termux-app) | 67,815 |
-| 10 | [Magisk](https://github.com/ian-o19/Magisk) | 65,070 |
-| 11 | [awesome-rust](https://github.com/ian-o19/awesome-rust) | 61,863 |
-| 12 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,900 |
+| 1 | [rea](https://github.com/ian-o19/rea) | 515,758 |
+| 2 | [superpowers](https://github.com/ian-o19/superpowers) | 345,620 |
+| 3 | [opencode](https://github.com/ian-o19/opencode) | 237,665 |
+| 4 | [orca](https://github.com/ian-o19/orca) | 223,290 |
+| 5 | [HelloGitHub](https://github.com/ian-o19/HelloGitHub) | 199,405 |
+| 6 | [graphify](https://github.com/ian-o19/graphify) | 166,549 |
+| 7 | [cc-switch](https://github.com/ian-o19/cc-switch) | 165,051 |
+| 8 | [Awesome-Hacking](https://github.com/ian-o19/Awesome-Hacking) | 129,590 |
+| 9 | [awesome-mac](https://github.com/ian-o19/awesome-mac) | 122,056 |
+| 10 | [t3code](https://github.com/ian-o19/t3code) | 117,232 |
+| 11 | [dsh-Go](https://github.com/ian-o19/dsh-Go) | 84,845 |
+| 12 | [OpenSpec](https://github.com/ian-o19/OpenSpec) | 78,074 |
+| 13 | [uBlock](https://github.com/ian-o19/uBlock) | 70,647 |
+| 14 | [v2rayNG](https://github.com/ian-o19/v2rayNG) | 68,795 |
+| 15 | [termux-app](https://github.com/ian-o19/termux-app) | 68,203 |
+| 16 | [awesome-nodejs](https://github.com/ian-o19/awesome-nodejs) | 67,987 |
+| 17 | [Magisk](https://github.com/ian-o19/Magisk) | 65,217 |
+| 18 | [chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp) | 64,971 |
+| 19 | [awesome-rust](https://github.com/ian-o19/awesome-rust) | 62,027 |
+| 20 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,893 |
+| 21 | [codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp) | 50,477 |
 
 ## 代理客戶端與核心
 
@@ -108,6 +119,15 @@ Ian（ian-o19）所有 fork 的分類索引，共 60 個。fork 本身保留在�
 | [freefall](https://github.com/ian-o19/freefall) | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | `6a7010af3c87` | 語音＋螢幕代理，說話就能操作電腦（macOS 為主） | 語音代理、螢幕代理、電腦代理、walidboulanouar |
 | [dsh-Go](https://github.com/ian-o19/dsh-Go) · [快照](https://github.com/ian-o19/fork-collection-dsh-Go) | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | `9a2c6fe1f132` | 把 DeepSeek Harness、Claude Code、Codex 等代理裝進手機 | 手機代理、DeepSeek、Claude Code、Codex、ccch1mneyyy、有快照倉庫 |
 | [alma](https://github.com/ian-o19/alma) | [yetone/alma](https://github.com/yetone/alma) | — | 桌面 AI 代理 harness，手機監控 | 代理 harness、桌面代理、yetone、大倉庫，僅 fork |
+| [superpowers](https://github.com/ian-o19/superpowers) | [obra/superpowers](https://github.com/obra/superpowers) | — | coding agent 技能框架與開發方法論 | 技能框架、方法論、TDD、子代理、obra |
+| [opencode](https://github.com/ian-o19/opencode) | [anomalyco/opencode](https://github.com/anomalyco/opencode) | — | 開源 AI coding agent（終端機＋桌面 App） | coding agent、開源代理、多模型、anomalyco、大倉庫，僅 fork |
+| [orca](https://github.com/ian-o19/orca) | [stablyai/orca](https://github.com/stablyai/orca) | — | 多 agent 編排 ADE，桌面／手機／遠端主機 | 多代理編排、ADE、worktree、stablyai、大倉庫，僅 fork |
+| [graphify](https://github.com/ian-o19/graphify) | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | — | 本機知識圖譜，供 coding agent 查詢 | 知識圖譜、程式碼圖譜、tree-sitter、Graphify-Labs |
+| [cc-switch](https://github.com/ian-o19/cc-switch) | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | — | 桌面集中管理 AI CLI 的 provider／skills／MCP | provider 管理、Claude Code、Codex、MCP 設定、farion1231、大倉庫，僅 fork |
+| [t3code](https://github.com/ian-o19/t3code) | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | — | coding agent 控制平面，桌面／Web／手機共用介面 | agent 控制平面、手機核准、Tailscale、pingdotgg、大倉庫，僅 fork |
+| [OpenSpec](https://github.com/ian-o19/OpenSpec) | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | — | spec-driven development 流程工具 | 規格驅動、SDD、規格、Fission-AI |
+| [chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp) | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | — | Chrome DevTools 官方 MCP server | Chrome、DevTools、MCP、瀏覽器除錯、Google 官方 |
+| [codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp) | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | — | 本機程式碼知識圖譜 MCP server | 程式碼圖譜、MCP、本機索引、DeusData、大倉庫，僅 fork |
 
 ## Awesome 清單
 
