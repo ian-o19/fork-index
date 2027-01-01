@@ -1,6 +1,6 @@
 # Fork 索引
 
-Ian（ian-o19）所有 fork 的分類索引，共 70 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
+Ian（ian-o19）所有 fork 的分類索引，共 72 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
 
 - 更新日期：2026-12-30
 - 自有倉庫：[anytls](https://github.com/ian-o19/anytls)（非 fork）
@@ -16,6 +16,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 70 個。fork 本身保留在�
 
 最近補入：
 
+- 2027-01-01：[langextract](https://github.com/ian-o19/langextract)、[gemini-api-cli](https://github.com/ian-o19/gemini-api-cli)（Google AI 工具文章，AI 工具；上游 ⭐40,166／6,320，未達 50K，入「AI 工具」List）
 - 2026-12-30：[superpowers](https://github.com/ian-o19/superpowers)、[opencode](https://github.com/ian-o19/opencode)、[orca](https://github.com/ian-o19/orca)、[graphify](https://github.com/ian-o19/graphify)、[cc-switch](https://github.com/ian-o19/cc-switch)、[t3code](https://github.com/ian-o19/t3code)、[OpenSpec](https://github.com/ian-o19/OpenSpec)、[chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp)、[codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp)、[security-audit-skill](https://github.com/ian-o19/security-audit-skill)（AI 效率工具日報，AI 工具；上游皆 ⭐50,000 以上，只入「高星 fork」List）
 
 - 2026-12-25：[alma](https://github.com/ian-o19/alma)（桌面代理 harness，AI 工具；大倉庫，僅 fork）
@@ -130,6 +131,8 @@ Ian（ian-o19）所有 fork 的分類索引，共 70 個。fork 本身保留在�
 | [chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp) | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | — | Chrome DevTools 官方 MCP server | Chrome、DevTools、MCP、瀏覽器除錯、Google 官方 |
 | [codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp) | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | — | 本機程式碼知識圖譜 MCP server | 程式碼圖譜、MCP、本機索引、DeusData、大倉庫，僅 fork |
 | [security-audit-skill](https://github.com/ian-o19/security-audit-skill) | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | — | Cloudflare 官方 coding-agent 安全稽核 skill | 安全稽核、威脅模型、Cloudflare、skill |
+| [langextract](https://github.com/ian-o19/langextract) | [google/langextract](https://github.com/google/langextract) | — | 長文件結構化抽取，每個事實標回原文位置 | 文件抽取、結構化、溯源、合約、逐字稿、Google 官方 |
+| [gemini-api-cli](https://github.com/ian-o19/gemini-api-cli) | [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | — | Gemini API 官方 CLI（實驗性）：圖／影／音／轉錄／大檔案 | Gemini、CLI、多模態、轉錄、Google 官方 |
 
 ## Awesome 清單
 
