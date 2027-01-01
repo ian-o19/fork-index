@@ -1,6 +1,6 @@
 # Fork 索引
 
-Ian（ian-o19）所有 fork 的分類索引，共 78 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
+Ian（ian-o19）所有 fork 的分類索引，共 79 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
 
 - 更新日期：2027-01-02
 - 自有倉庫：[anytls](https://github.com/ian-o19/anytls)（非 fork）
@@ -16,7 +16,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 78 個。fork 本身保留在�
 
 最近補入：
 
-- 2027-01-02：[Humanizer-zh](https://github.com/ian-o19/Humanizer-zh)（中文去 AI 味，AI 工具 List）、[skills](https://github.com/ian-o19/skills)、[ui-ux-pro-max-skill](https://github.com/ian-o19/ui-ux-pro-max-skill)、[impeccable](https://github.com/ian-o19/impeccable)、[hyperframes](https://github.com/ian-o19/hyperframes)、[remotion](https://github.com/ian-o19/remotion)（設計/影片技能，上游皆 ⭐50,000 以上，只入「高星 fork」List；僅收藏，未安裝）
+- 2027-01-02：[humanizer](https://github.com/ian-o19/humanizer)（英文去 AI 味，高星 fork）、[Humanizer-zh](https://github.com/ian-o19/Humanizer-zh)（中文去 AI 味，AI 工具 List）、[skills](https://github.com/ian-o19/skills)、[ui-ux-pro-max-skill](https://github.com/ian-o19/ui-ux-pro-max-skill)、[impeccable](https://github.com/ian-o19/impeccable)、[hyperframes](https://github.com/ian-o19/hyperframes)、[remotion](https://github.com/ian-o19/remotion)（設計/影片技能，上游皆 ⭐50,000 以上，只入「高星 fork」List；僅收藏，未安裝）
 
 - 2027-01-01：[langextract](https://github.com/ian-o19/langextract)、[gemini-api-cli](https://github.com/ian-o19/gemini-api-cli)（Google AI 工具文章，AI 工具；上游 ⭐40,166／6,320，未達 50K，入「AI 工具」List）
 - 2026-12-30：[superpowers](https://github.com/ian-o19/superpowers)、[opencode](https://github.com/ian-o19/opencode)、[orca](https://github.com/ian-o19/orca)、[graphify](https://github.com/ian-o19/graphify)、[cc-switch](https://github.com/ian-o19/cc-switch)、[t3code](https://github.com/ian-o19/t3code)、[OpenSpec](https://github.com/ian-o19/OpenSpec)、[chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp)、[codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp)、[security-audit-skill](https://github.com/ian-o19/security-audit-skill)（AI 效率工具日報，AI 工具；上游皆 ⭐50,000 以上，只入「高星 fork」List）
@@ -49,18 +49,19 @@ Ian（ian-o19）所有 fork 的分類索引，共 78 個。fork 本身保留在�
 | 13 | [hyperframes](https://github.com/ian-o19/hyperframes) | 118,195 |
 | 14 | [t3code](https://github.com/ian-o19/t3code) | 117,232 |
 | 15 | [security-audit-skill](https://github.com/ian-o19/security-audit-skill) | 91,171 |
-| 16 | [dsh-Go](https://github.com/ian-o19/dsh-Go) | 84,845 |
-| 17 | [remotion](https://github.com/ian-o19/remotion) | 82,935 |
-| 18 | [OpenSpec](https://github.com/ian-o19/OpenSpec) | 78,074 |
-| 19 | [uBlock](https://github.com/ian-o19/uBlock) | 70,647 |
-| 20 | [v2rayNG](https://github.com/ian-o19/v2rayNG) | 68,795 |
-| 21 | [termux-app](https://github.com/ian-o19/termux-app) | 68,203 |
-| 22 | [awesome-nodejs](https://github.com/ian-o19/awesome-nodejs) | 67,987 |
-| 23 | [Magisk](https://github.com/ian-o19/Magisk) | 65,217 |
-| 24 | [chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp) | 64,971 |
-| 25 | [awesome-rust](https://github.com/ian-o19/awesome-rust) | 62,027 |
-| 26 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,893 |
-| 27 | [codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp) | 50,477 |
+| 16 | [humanizer](https://github.com/ian-o19/humanizer) | 86,539 |
+| 17 | [dsh-Go](https://github.com/ian-o19/dsh-Go) | 84,845 |
+| 18 | [remotion](https://github.com/ian-o19/remotion) | 82,935 |
+| 19 | [OpenSpec](https://github.com/ian-o19/OpenSpec) | 78,074 |
+| 20 | [uBlock](https://github.com/ian-o19/uBlock) | 70,647 |
+| 21 | [v2rayNG](https://github.com/ian-o19/v2rayNG) | 68,795 |
+| 22 | [termux-app](https://github.com/ian-o19/termux-app) | 68,203 |
+| 23 | [awesome-nodejs](https://github.com/ian-o19/awesome-nodejs) | 67,987 |
+| 24 | [Magisk](https://github.com/ian-o19/Magisk) | 65,217 |
+| 25 | [chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp) | 64,971 |
+| 26 | [awesome-rust](https://github.com/ian-o19/awesome-rust) | 62,027 |
+| 27 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,893 |
+| 28 | [codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp) | 50,477 |
 
 ## 代理客戶端與核心
 
