@@ -1,8 +1,8 @@
 # Fork 索引
 
-Ian（ian-o19）所有 fork 的分類索引，共 72 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
+Ian（ian-o19）所有 fork 的分類索引，共 78 個。fork 本身保留在各自的倉庫，可與上游同步；本倉庫只是總目錄。
 
-- 更新日期：2026-12-30
+- 更新日期：2027-01-02
 - 自有倉庫：[anytls](https://github.com/ian-o19/anytls)（非 fork）
 - 快照合集：[fork-collection](https://github.com/ian-o19/fork-collection)（大倉庫另有專屬 `fork-collection-<名稱>`）
 
@@ -16,6 +16,8 @@ Ian（ian-o19）所有 fork 的分類索引，共 72 個。fork 本身保留在�
 
 最近補入：
 
+- 2027-01-02：[Humanizer-zh](https://github.com/ian-o19/Humanizer-zh)（中文去 AI 味，AI 工具 List）、[skills](https://github.com/ian-o19/skills)、[ui-ux-pro-max-skill](https://github.com/ian-o19/ui-ux-pro-max-skill)、[impeccable](https://github.com/ian-o19/impeccable)、[hyperframes](https://github.com/ian-o19/hyperframes)、[remotion](https://github.com/ian-o19/remotion)（設計/影片技能，上游皆 ⭐50,000 以上，只入「高星 fork」List；僅收藏，未安裝）
+
 - 2027-01-01：[langextract](https://github.com/ian-o19/langextract)、[gemini-api-cli](https://github.com/ian-o19/gemini-api-cli)（Google AI 工具文章，AI 工具；上游 ⭐40,166／6,320，未達 50K，入「AI 工具」List）
 - 2026-12-30：[superpowers](https://github.com/ian-o19/superpowers)、[opencode](https://github.com/ian-o19/opencode)、[orca](https://github.com/ian-o19/orca)、[graphify](https://github.com/ian-o19/graphify)、[cc-switch](https://github.com/ian-o19/cc-switch)、[t3code](https://github.com/ian-o19/t3code)、[OpenSpec](https://github.com/ian-o19/OpenSpec)、[chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp)、[codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp)、[security-audit-skill](https://github.com/ian-o19/security-audit-skill)（AI 效率工具日報，AI 工具；上游皆 ⭐50,000 以上，只入「高星 fork」List）
 
@@ -28,7 +30,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 72 個。fork 本身保留在�
 
 ## 高星 fork（上游 ⭐50,000 以上）
 
-規則（2026-12-28 修訂，原 2026-12-25 為萬星）：上游星數達 50,000 以上的 fork 只入 List [高星 fork](https://github.com/stars/ian-o19/lists/%E9%AB%98%E6%98%9F-fork)，不入普通分類列表；以下按星數由高到低（星數查於 2026-12-30，會隨時間變動）。本索引的分類表格仍保留全部 fork 作總目錄。
+規則（2026-12-28 修訂，原 2026-12-25 為萬星）：上游星數達 50,000 以上的 fork 只入 List [高星 fork](https://github.com/stars/ian-o19/lists/%E9%AB%98%E6%98%9F-fork)，不入普通分類列表；以下按星數由高到低（星數查於 2027-01-02，會隨時間變動）。本索引的分類表格仍保留全部 fork 作總目錄。
 
 | 排名 | Fork | 上游星數 |
 |---|---|---|
@@ -36,24 +38,29 @@ Ian（ian-o19）所有 fork 的分類索引，共 72 個。fork 本身保留在�
 | 2 | [superpowers](https://github.com/ian-o19/superpowers) | 345,620 |
 | 3 | [opencode](https://github.com/ian-o19/opencode) | 237,665 |
 | 4 | [orca](https://github.com/ian-o19/orca) | 223,290 |
-| 5 | [HelloGitHub](https://github.com/ian-o19/HelloGitHub) | 199,405 |
-| 6 | [graphify](https://github.com/ian-o19/graphify) | 166,549 |
-| 7 | [cc-switch](https://github.com/ian-o19/cc-switch) | 165,051 |
-| 8 | [Awesome-Hacking](https://github.com/ian-o19/Awesome-Hacking) | 129,590 |
-| 9 | [awesome-mac](https://github.com/ian-o19/awesome-mac) | 122,056 |
-| 10 | [t3code](https://github.com/ian-o19/t3code) | 117,232 |
-| 11 | [security-audit-skill](https://github.com/ian-o19/security-audit-skill) | 91,171 |
-| 12 | [dsh-Go](https://github.com/ian-o19/dsh-Go) | 84,845 |
-| 13 | [OpenSpec](https://github.com/ian-o19/OpenSpec) | 78,074 |
-| 14 | [uBlock](https://github.com/ian-o19/uBlock) | 70,647 |
-| 15 | [v2rayNG](https://github.com/ian-o19/v2rayNG) | 68,795 |
-| 16 | [termux-app](https://github.com/ian-o19/termux-app) | 68,203 |
-| 17 | [awesome-nodejs](https://github.com/ian-o19/awesome-nodejs) | 67,987 |
-| 18 | [Magisk](https://github.com/ian-o19/Magisk) | 65,217 |
-| 19 | [chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp) | 64,971 |
-| 20 | [awesome-rust](https://github.com/ian-o19/awesome-rust) | 62,027 |
-| 21 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,893 |
-| 22 | [codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp) | 50,477 |
+| 5 | [skills](https://github.com/ian-o19/skills) | 214,277 |
+| 6 | [HelloGitHub](https://github.com/ian-o19/HelloGitHub) | 199,405 |
+| 7 | [ui-ux-pro-max-skill](https://github.com/ian-o19/ui-ux-pro-max-skill) | 177,945 |
+| 8 | [graphify](https://github.com/ian-o19/graphify) | 166,549 |
+| 9 | [cc-switch](https://github.com/ian-o19/cc-switch) | 165,051 |
+| 10 | [impeccable](https://github.com/ian-o19/impeccable) | 135,096 |
+| 11 | [Awesome-Hacking](https://github.com/ian-o19/Awesome-Hacking) | 129,590 |
+| 12 | [awesome-mac](https://github.com/ian-o19/awesome-mac) | 122,056 |
+| 13 | [hyperframes](https://github.com/ian-o19/hyperframes) | 118,195 |
+| 14 | [t3code](https://github.com/ian-o19/t3code) | 117,232 |
+| 15 | [security-audit-skill](https://github.com/ian-o19/security-audit-skill) | 91,171 |
+| 16 | [dsh-Go](https://github.com/ian-o19/dsh-Go) | 84,845 |
+| 17 | [remotion](https://github.com/ian-o19/remotion) | 82,935 |
+| 18 | [OpenSpec](https://github.com/ian-o19/OpenSpec) | 78,074 |
+| 19 | [uBlock](https://github.com/ian-o19/uBlock) | 70,647 |
+| 20 | [v2rayNG](https://github.com/ian-o19/v2rayNG) | 68,795 |
+| 21 | [termux-app](https://github.com/ian-o19/termux-app) | 68,203 |
+| 22 | [awesome-nodejs](https://github.com/ian-o19/awesome-nodejs) | 67,987 |
+| 23 | [Magisk](https://github.com/ian-o19/Magisk) | 65,217 |
+| 24 | [chrome-devtools-mcp](https://github.com/ian-o19/chrome-devtools-mcp) | 64,971 |
+| 25 | [awesome-rust](https://github.com/ian-o19/awesome-rust) | 62,027 |
+| 26 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) | 54,893 |
+| 27 | [codebase-memory-mcp](https://github.com/ian-o19/codebase-memory-mcp) | 50,477 |
 
 ## 代理客戶端與核心
 
@@ -112,6 +119,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 72 個。fork 本身保留在�
 
 | Fork | 上游 | 快照 commit | 說明 | 中文關鍵字／別名 |
 |---|---|---|---|---|
+| [Humanizer-zh](https://github.com/ian-o19/Humanizer-zh) | [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | — | 中文去 AI 味技能（MIT） | 去AI味、人話改寫、寫作、中文 |
 | [siri-llm](https://github.com/ian-o19/siri-llm) | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | `b2ee15aa31bb` | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 | Siri、大模型、LLM、MITM 模組、Surge |
 | [muse-xkit](https://github.com/ian-o19/muse-xkit) | [Jonnyhlkw/muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) | `72602c6dbecf` | Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 l… | X 工具、推特、唯讀、AI agent、Jonnyhlkw |
 | [gpt-engineer](https://github.com/ian-o19/gpt-engineer) · [快照](https://github.com/ian-o19/fork-collection-gpt-engineer) | [AntonOsika/gpt-engineer](https://github.com/AntonOsika/gpt-engineer) | `a90fcd543eed` | CLI platform to experiment with codegen. Precursor to: https://lovable.dev | 程式生成、codegen、CLI、AI 寫程式、有快照倉庫 |
