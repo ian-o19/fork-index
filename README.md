@@ -10,7 +10,7 @@ Ian（ian-o19）所有 fork 的分類索引，共 84 個。fork 本身保留在�
 
 在本頁用瀏覽器搜尋（Ctrl+F／⌘F）輸入中文關鍵字即可命中，例如「圖示」「規則集」「輸入法」「編輯器」「去廣告」。表格最後一欄是中文關鍵字／別名；標「有快照倉庫」者另有唯讀文字快照 `fork-collection-<名稱>`，可同步的是 fork 本身。
 
-[高星 fork](#高星-fork上游-10000-以上) · 分類目錄：[代理客戶端與核心](#代理客戶端與核心) · [規則集](#規則集) · [代理工具與腳本](#代理工具與腳本) · [AI 工具](#ai-工具) · [Awesome 清單](#awesome-清單) · [Android 與系統](#android-與系統) · [輸入法](#輸入法) · [日曆與生活](#日曆與生活)
+[高星 fork](#高星-fork上游-50000-以上) · 分類目錄：[代理客戶端與核心](#代理客戶端與核心) · [規則集](#規則集) · [代理工具與腳本](#代理工具與腳本) · [AI 工具](#ai-工具) · [Awesome 清單](#awesome-清單) · [Android 與系統](#android-與系統) · [輸入法](#輸入法) · [日曆與生活](#日曆與生活)
 
 入庫規則（2026-12-28 定）：大倉庫（約 100MB 以上）只 fork 備份、不入 fork-collection 快照，索引標明「大倉庫，僅 fork」即可，不留待入庫狀態。
 
@@ -142,6 +142,8 @@ Ian（ian-o19）所有 fork 的分類索引，共 84 個。fork 本身保留在�
 | [security-audit-skill](https://github.com/ian-o19/security-audit-skill) | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | — | Cloudflare 官方 coding-agent 安全稽核 skill | 安全稽核、威脅模型、Cloudflare、skill |
 | [langextract](https://github.com/ian-o19/langextract) | [google/langextract](https://github.com/google/langextract) | — | 長文件結構化抽取，每個事實標回原文位置 | 文件抽取、結構化、溯源、合約、逐字稿、Google 官方 |
 | [gemini-api-cli](https://github.com/ian-o19/gemini-api-cli) | [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | — | Gemini API 官方 CLI（實驗性）：圖／影／音／轉錄／大檔案 | Gemini、CLI、多模態、轉錄、Google 官方 |
+| [MuseLink](https://github.com/ian-o19/MuseLink) | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | — | Muse 派工給本地 coding agent，預審＋手機批准＋Git 證據驗證（僅收藏，未安裝） | 本地代理、派工、手機批准、Muse、Aenvo |
+| [openai-skills](https://github.com/ian-o19/openai-skills) | [openai/skills](https://github.com/openai/skills) | — | OpenAI Codex 技能目錄（已封存）：CI 修復、審查意見處理等 | Codex、技能目錄、CI 修復、OpenAI 官方 |
 
 ## Awesome 清單
 
